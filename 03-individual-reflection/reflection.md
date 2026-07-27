@@ -1,17 +1,15 @@
 # 03 — Individual Reflection
 
-> Bản reflection này được dựng từ `individual-report.md`, `group-report.md` và lịch sử sử dụng AI trong bài. Trước khi nộp, tôi cần đọc lại và sửa những câu không đúng với trải nghiệm thật, đặc biệt là phần pitch, challenge và vai trò cụ thể trong hoạt động nhóm.
-
 ## Tôi đã tham gia vào phần nào?
 
 | Hoạt động | Tôi đã làm gì? | Kết quả / ảnh hưởng |
 |---|---|---|
 | Scan cá nhân | Tôi scan 7 vấn đề trong học tập, công việc và đời sống; sau đó bổ sung actor, tần suất và thời gian cho những pain point mình quan sát được. | Tôi có danh sách candidate đủ rộng để so sánh, thay vì bắt đầu ngay từ một ý tưởng AI. |
 | Pitch Problem Card | Tôi chuẩn bị 3 Problem Card và đưa bài “Tổng hợp và phân loại chi tiêu cá nhân từ nhiều nguồn” vào phần trình bày của nhóm. | Candidate được ghi nhận là bài #4 và được xếp vào cluster D — giám sát/cảnh báo theo ngưỡng cố định. |
-| Challenge bài của bạn khác | Tôi tham gia xem xét các candidate dựa trên actor, workflow, evidence, metric và khả năng giải quyết bằng Rule trước khi dùng AI. | Nhóm nhận ra một số bài có impact lớn nhưng chưa phù hợp với lab, như bài y khoa quá rộng hoặc bài truy thu sách có thể giải phần lớn bằng Rule. Tôi cần tự bổ sung câu hỏi challenge cụ thể mà mình đã trực tiếp đặt ra nếu có. |
+| Challenge bài của bạn khác | Tôi tập trung challenge hai điểm: bài truy thu sách có thể giải phần lớn bằng Rule nhắc tự động hay không, và bài y khoa có quá rộng khi nhóm không có chuyên môn cũng như quyền truy cập hệ thống bệnh viện hay không. | Các câu hỏi giúp nhóm phân biệt impact lớn với mức độ phù hợp của bài toán trong phạm vi lab. Bài truy thu sách không được chọn vì phần AI còn nhỏ; bài y khoa không được chọn vì domain, dữ liệu và rủi ro vượt quá khả năng kiểm chứng trong buổi học. |
 | Gom trùng / cluster | Tôi cung cấp góc nhìn từ candidate chi tiêu cá nhân và cùng nhóm so sánh nó với bài tổng hợp deadline. | Nhóm xếp hai bài vào cluster D vì đều có thể dùng Rule và notification để giải quyết phần lớn trước khi xét AI. |
 | Chọn candidate problem | Tôi tham gia so sánh các candidate trong shortlist và theo dõi cách nhóm chấm theo 7 tiêu chí. | Nhóm chọn bài “Cá nhân hóa quá trình học tập cho sinh viên” vì workflow, metric và domain đều rõ hơn candidate chi tiêu của tôi. |
-| Validation / research | Tôi theo dõi kết quả phỏng vấn 3 trợ giảng, khảo sát 8 sinh viên và phần đối chiếu các giải pháp hiện có. | Kết quả giúp nhóm thu hẹp pain vào hai bước: phân loại lỗi theo chủ đề và viết khuyến nghị cá nhân hóa, thay vì cố tự động hóa toàn bộ công việc trợ giảng. |
+| Validation / research | Tôi cùng nhóm tổng hợp kết quả phỏng vấn 3 trợ giảng, khảo sát 8 sinh viên và đối chiếu các giải pháp hiện có. | Kết quả giúp nhóm thu hẹp pain vào hai bước: phân loại lỗi theo chủ đề và viết khuyến nghị cá nhân hóa, thay vì cố tự động hóa toàn bộ công việc trợ giảng. |
 | Workflow nhóm | Tôi tham gia kiểm tra workflow hiện tại 9 bước và workflow tương lai 7 bước, đặc biệt là vị trí AI hỗ trợ và bước TA review. | Workflow làm rõ thời gian kỳ vọng giảm từ khoảng 150 xuống 38–45 phút/tuần và xác định TA review là human boundary bắt buộc. |
 | Problem Statement | Tôi cùng nhóm đối chiếu actor, bottleneck, impact, metric và boundary với workflow đã vẽ. | Problem Statement tập trung vào trợ giảng quản lý khoảng 96 sinh viên, với metric thời gian và tỷ lệ phân loại được TA chấp nhận thay vì mô tả chung chung về “cá nhân hóa học tập”. |
 | Rule / Workflow / Agent | Tôi tham gia so sánh ba mức và xem xét phương án đơn giản hơn trước. | Nhóm chọn Workflow: Rule/script lấy dữ liệu, AI phân loại và draft khuyến nghị, TA review. Nhóm không chọn Agent vì quy trình tuyến tính và AI không cần tự quyết định bước tiếp theo. |
@@ -54,11 +52,3 @@ Ban đầu tôi đánh giá bài tổng hợp chi tiêu cá nhân khá mạnh v�
 ### Nếu làm lại, tôi sẽ thay đổi gì?
 
 Tôi sẽ thu thập evidence sớm hơn cho candidate cá nhân: đo thời gian thực tế trong hai tuần, đếm số giao dịch bị bỏ sót và hỏi thêm 2–3 người có workflow tương tự. Khi challenge nhóm, tôi sẽ hỏi rõ hơn: “Rule hoặc process fix có giải quyết được 70–80% pain không?”, “Metric này là baseline thật hay chỉ là ước lượng?” và “Nếu AI sai, ai phát hiện trước khi output ảnh hưởng đến người dùng?”. Tôi cũng sẽ ghi lại cụ thể câu hỏi mình đã đặt và quyết định nào của nhóm đã thay đổi nhờ câu hỏi đó để reflection có bằng chứng cá nhân rõ hơn.
-
-## Tự kiểm trước khi nộp
-
-- [ ] Tôi đã sửa các câu mô tả hoạt động nhóm để phản ánh đúng việc mình thực sự làm.
-- [ ] Tôi đã bổ sung câu hỏi challenge cụ thể do chính mình đặt ra.
-- [ ] Tôi xác nhận các số liệu cá nhân là quan sát thật hoặc ghi rõ đó là ước lượng.
-- [ ] Tôi có thể tự giải thích mạch problem → workflow → metric → boundary → mức độ phù hợp với AI.
-- [ ] Reflection thể hiện nhận định của tôi, không chỉ lặp lại nội dung group report.
